@@ -396,6 +396,7 @@ Each folder represents a problem and is formatted:
 | [0133-clone-graph](https://github.com/AP3008/leetcode-submissions/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/AP3008/leetcode-submissions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AP3008/leetcode-submissions/tree/master/0210-course-schedule-ii) |
+| [2076-process-restricted-friend-requests](https://github.com/AP3008/leetcode-submissions/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
@@ -432,6 +433,7 @@ Each folder represents a problem and is formatted:
 | [0200-number-of-islands](https://github.com/AP3008/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0721-accounts-merge](https://github.com/AP3008/leetcode-submissions/tree/master/0721-accounts-merge) |
 | [1267-count-servers-that-communicate](https://github.com/AP3008/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/AP3008/leetcode-submissions/tree/master/2076-process-restricted-friend-requests) |
 ## Tournament Sort
 |  |
 | ------- |
