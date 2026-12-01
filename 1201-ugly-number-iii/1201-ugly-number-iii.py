@@ -5,6 +5,7 @@ class Solution:
         # We just need to find the search range which will be from 1 to ...
 
         def enough(num):
+            # Inclusion exclusion principal
             total = mid//a+mid/b+mid//c-mid//ab-mid//ac-mid//bc+mid//abc
             return total >= n
         
