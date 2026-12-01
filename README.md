@@ -279,6 +279,7 @@ Each folder represents a problem and is formatted:
 | [0704-binary-search](https://github.com/AP3008/leetcode-submissions/tree/master/0704-binary-search) |
 | [0981-time-based-key-value-store](https://github.com/AP3008/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
 | [1146-snapshot-array](https://github.com/AP3008/leetcode-submissions/tree/master/1146-snapshot-array) |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/AP3008/leetcode-submissions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [3934-smallest-unique-subarray](https://github.com/AP3008/leetcode-submissions/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
@@ -479,6 +480,7 @@ Each folder represents a problem and is formatted:
 | [0067-add-binary](https://github.com/AP3008/leetcode-submissions/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AP3008/leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0973-k-closest-points-to-origin](https://github.com/AP3008/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AP3008/leetcode-submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AP3008/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/AP3008/leetcode-submissions/tree/master/3360-stone-removal-game) |
@@ -524,6 +526,7 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/AP3008/leetcode-submissions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 ## Segment Tree
 |  |
 | ------- |
@@ -565,6 +568,7 @@ Each folder represents a problem and is formatted:
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AP3008/leetcode-submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -574,4 +578,20 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/AP3008/leetcode-submissions/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AP3008/leetcode-submissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
