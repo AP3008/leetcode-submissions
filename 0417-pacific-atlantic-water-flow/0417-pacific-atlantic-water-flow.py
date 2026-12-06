@@ -3,10 +3,9 @@ class Solution:
         # everything at edge we know we can reach an ocean. So the idea is to move inwards from each point. 
         # We keep track of this using two sets pac and atl. Where we put coordinates that can reach that ocean. If that coordinate is in both sets we can add it to our res
         # We need to include a pacSeen and atlSeen set that keeps track of the coordinates we have seen on a given DFS so we don't visit already seen elements. This gets passed into the DFS. 
-        # We can use a DFS search from each edge that we are exploring if, the current height is greater than the previous height we can add it to our ocean set. This means in the DFS we need to pass in the max(prevHeight, currHeight) so we know that given this path there is a way to the ocean.
+        # We can use a DFS search from each edge that we are exploring if, the current height is greater than the previous height we can add it to our ocean set. This means in the DFS we need to pass in the max(prevHeight, currHeight) so we know that given this path there is a way to the ocean. This max search is actually unecessary because if we continue to explore this will always be the case. 
 
         ROW, COL = len(heights), len(heights[0])
-        res = []
         def dfs(r,c,seen,height,oceanSet):
             if (r < 0 or
                 c < 0 or
@@ -44,10 +43,8 @@ class Solution:
             dfs(ROW-1,c,set(),heights[ROW-1][c],atl)
         
         # The intersection of the two sets 
-        ans = pac & atl
+        res = pac & atl
 
-        for r,c in ans:
-            res.append([r,c])
-        return res 
+        return [[r,c] for r,c in res] 
 
 
