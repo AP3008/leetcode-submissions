@@ -92,6 +92,7 @@ Each folder represents a problem and is formatted:
 | [0054-spiral-matrix](https://github.com/AP3008/leetcode-submissions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/AP3008/leetcode-submissions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/AP3008/leetcode-submissions/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/AP3008/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/AP3008/leetcode-submissions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/AP3008/leetcode-submissions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AP3008/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -146,6 +147,7 @@ Each folder represents a problem and is formatted:
 | [0053-maximum-subarray](https://github.com/AP3008/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AP3008/leetcode-submissions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/AP3008/leetcode-submissions/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/AP3008/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [0119-pascals-triangle-ii](https://github.com/AP3008/leetcode-submissions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AP3008/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/AP3008/leetcode-submissions/tree/master/0139-word-break) |
@@ -477,6 +479,7 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/AP3008/leetcode-submissions/tree/master/0054-spiral-matrix) |
+| [0064-minimum-path-sum](https://github.com/AP3008/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/AP3008/leetcode-submissions/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/AP3008/leetcode-submissions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AP3008/leetcode-submissions/tree/master/0200-number-of-islands) |
