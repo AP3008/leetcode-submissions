@@ -5,7 +5,7 @@ class Solution:
         ROW, COL = len(grid), len(grid[0])
         dp = [[0] * COL for _ in range(ROW)]
         dp[0][0] = grid[0][0]
-        # Since the dp has 1 extra element we can take the top and left safetly. if we add 1 to the top
+    
         for i in range(1,ROW):
             dp[i][0] = dp[i-1][0] + grid[i][0]
         
