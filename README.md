@@ -157,6 +157,7 @@ Each folder represents a problem and is formatted:
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AP3008/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/AP3008/leetcode-submissions/tree/master/0139-word-break) |
 | [0322-coin-change](https://github.com/AP3008/leetcode-submissions/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/AP3008/leetcode-submissions/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/AP3008/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/AP3008/leetcode-submissions/tree/master/0542-01-matrix) |
 | [1143-longest-common-subsequence](https://github.com/AP3008/leetcode-submissions/tree/master/1143-longest-common-subsequence) |
@@ -326,6 +327,7 @@ Each folder represents a problem and is formatted:
 | [0067-add-binary](https://github.com/AP3008/leetcode-submissions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/AP3008/leetcode-submissions/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/AP3008/leetcode-submissions/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/AP3008/leetcode-submissions/tree/master/0338-counting-bits) |
 ## Pigeonhole Principle
 |  |
 | ------- |
