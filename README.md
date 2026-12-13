@@ -34,6 +34,7 @@ Each folder represents a problem and is formatted:
 | [0383-ransom-note](https://github.com/AP3008/leetcode-submissions/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/AP3008/leetcode-submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AP3008/leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0621-task-scheduler](https://github.com/AP3008/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/AP3008/leetcode-submissions/tree/master/0721-accounts-merge) |
 | [0981-time-based-key-value-store](https://github.com/AP3008/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
 | [1146-snapshot-array](https://github.com/AP3008/leetcode-submissions/tree/master/1146-snapshot-array) |
@@ -114,6 +115,7 @@ Each folder represents a problem and is formatted:
 | [0416-partition-equal-subset-sum](https://github.com/AP3008/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/AP3008/leetcode-submissions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/AP3008/leetcode-submissions/tree/master/0542-01-matrix) |
+| [0621-task-scheduler](https://github.com/AP3008/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0695-max-area-of-island](https://github.com/AP3008/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/AP3008/leetcode-submissions/tree/master/0704-binary-search) |
 | [0721-accounts-merge](https://github.com/AP3008/leetcode-submissions/tree/master/0721-accounts-merge) |
@@ -194,6 +196,7 @@ Each folder represents a problem and is formatted:
 | [0217-contains-duplicate](https://github.com/AP3008/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AP3008/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/AP3008/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/AP3008/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/AP3008/leetcode-submissions/tree/master/0721-accounts-merge) |
 | [0973-k-closest-points-to-origin](https://github.com/AP3008/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/AP3008/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
@@ -252,6 +255,7 @@ Each folder represents a problem and is formatted:
 | [0023-merge-k-sorted-lists](https://github.com/AP3008/leetcode-submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AP3008/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/AP3008/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/AP3008/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/AP3008/leetcode-submissions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/AP3008/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/AP3008/leetcode-submissions/tree/master/1046-last-stone-weight) |
@@ -265,6 +269,7 @@ Each folder represents a problem and is formatted:
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/AP3008/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AP3008/leetcode-submissions/tree/master/0383-ransom-note) |
+| [0621-task-scheduler](https://github.com/AP3008/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [1267-count-servers-that-communicate](https://github.com/AP3008/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 ## Quickselect
 |  |
@@ -582,6 +587,7 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/AP3008/leetcode-submissions/tree/master/0055-jump-game) |
+| [0621-task-scheduler](https://github.com/AP3008/leetcode-submissions/tree/master/0621-task-scheduler) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AP3008/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AP3008/leetcode-submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AP3008/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
