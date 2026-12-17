@@ -144,6 +144,7 @@ Each folder represents a problem and is formatted:
 | [3411-maximum-subarray-with-equal-products](https://github.com/AP3008/leetcode-submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AP3008/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AP3008/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AP3008/leetcode-submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/AP3008/leetcode-submissions/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AP3008/leetcode-submissions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AP3008/leetcode-submissions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -659,6 +660,7 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AP3008/leetcode-submissions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AP3008/leetcode-submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
