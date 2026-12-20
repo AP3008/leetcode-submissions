@@ -135,6 +135,7 @@ Each folder represents a problem and is formatted:
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AP3008/leetcode-submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AP3008/leetcode-submissions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AP3008/leetcode-submissions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/AP3008/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/AP3008/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AP3008/leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AP3008/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
@@ -307,6 +308,7 @@ Each folder represents a problem and is formatted:
 | [0150-evaluate-reverse-polish-notation](https://github.com/AP3008/leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/AP3008/leetcode-submissions/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/AP3008/leetcode-submissions/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/AP3008/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AP3008/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AP3008/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
@@ -327,6 +329,7 @@ Each folder represents a problem and is formatted:
 | [0042-trapping-rain-water](https://github.com/AP3008/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AP3008/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/AP3008/leetcode-submissions/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/AP3008/leetcode-submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AP3008/leetcode-submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Binary Search
 |  |
