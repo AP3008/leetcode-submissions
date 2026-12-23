@@ -4,11 +4,8 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        # return not len(set(nums)) == len(nums)
-
-        seen = {}
-        for x in nums:
-            if x in seen:
-                return True 
-            seen[x] = True 
+        seen = set()
+        for n in nums:
+            if n in seen: return True 
+            seen.add(n)
         return False 
