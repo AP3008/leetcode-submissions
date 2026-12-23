@@ -1,9 +1,9 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        seen = defaultdict() 
+        seen = {}
         for i in range(len(nums)):
-            v = target - nums[i]
-            if v in seen:
-                return [seen[v], i]
-            seen[nums[i]] = i 
-        
+            val = target - nums[i]
+            if val in seen:
+                return [seen[val], i]
+            seen[nums[i]] = i
+        return -1 
