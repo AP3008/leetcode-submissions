@@ -13,7 +13,7 @@ class Solution:
         q = deque([root]) 
         res = []
         while q:
-            tmp = None
+            res.append(q[-1].val)
             for _ in range(len(q)):
                 node = q.popleft()
                 if node.left: 
@@ -21,7 +21,6 @@ class Solution:
                 if node.right:
                     q.append(node.right)
                 tmp = node
-            res.append(tmp.val)
         return res  
                 
 
