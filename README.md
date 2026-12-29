@@ -239,6 +239,7 @@ Each folder represents a problem and is formatted:
 | [0008-string-to-integer-atoi](https://github.com/AP3008/leetcode-submissions/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/AP3008/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AP3008/leetcode-submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/AP3008/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AP3008/leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/AP3008/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/AP3008/leetcode-submissions/tree/master/0067-add-binary) |
@@ -316,6 +317,7 @@ Each folder represents a problem and is formatted:
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AP3008/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/AP3008/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AP3008/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/AP3008/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
@@ -682,6 +684,7 @@ Each folder represents a problem and is formatted:
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AP3008/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AP3008/leetcode-submissions/tree/master/0022-generate-parentheses) |
 ## Data Stream
 |  |
