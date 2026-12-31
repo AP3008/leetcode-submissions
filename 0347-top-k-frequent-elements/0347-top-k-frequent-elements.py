@@ -1,20 +1,14 @@
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        bucket = [[] for i in range(len(nums)+1)]
-        tracker = {}
-        for x in nums:
-            tracker[x] = tracker.get(x, 0) + 1
+        n = len(nums)
+        freq = [[] for _ in range(n+1)]
+        ctr = Counter(nums)
+        res = [] 
+        for key, v in ctr.items():
+            freq[v].append(key)
         
-        for v, i in tracker.items():
-            bucket[i].append(v)
-        
-        res = []
-
-        for i in range(len(bucket)-1, 0, -1):
-            for num in bucket[i]:
-                res.append(num)
-                if len(res) == k:
-                    return res
-        return res
-        
-        
+        for i in range(len(freq)-1,-1,-1):
+            for n in freq[i]:
+                res.append(n)
+                k-=1
+                if k == 0: return res 
