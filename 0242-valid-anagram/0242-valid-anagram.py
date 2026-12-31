@@ -1,14 +1,11 @@
 class Solution:
-    def isAnagram(self, s: str, t: str) -> bool:
-        if len(s) != len(t): return False
-        ana = {}
-        for c in s:
-            ana[c] = ana.get(c,0)+1
-        
+    def isAnagram(self, s: str, t: str) -> bool:    
+        need = Counter(s)
+
         for c in t:
-            if c not in ana: return False
-            ana[c] -= 1
-            if ana[c] <= 0:
-                del ana[c]
+            if c not in need: return False
+            need[c]-=1
+            if need[c] == 0:
+                del need[c]
         
-        return not ana
+        return not need
