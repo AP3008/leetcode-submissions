@@ -363,6 +363,7 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AP3008/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/AP3008/leetcode-submissions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AP3008/leetcode-submissions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/AP3008/leetcode-submissions/tree/master/0704-binary-search) |
 | [0981-time-based-key-value-store](https://github.com/AP3008/leetcode-submissions/tree/master/0981-time-based-key-value-store) |
@@ -753,4 +754,8 @@ Each folder represents a problem and is formatted:
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AP3008/leetcode-submissions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AP3008/leetcode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
