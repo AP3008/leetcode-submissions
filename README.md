@@ -73,6 +73,7 @@ Each folder represents a problem and is formatted:
 | [0031-next-permutation](https://github.com/AP3008/leetcode-submissions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/AP3008/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/AP3008/leetcode-submissions/tree/master/0061-rotate-list) |
+| [0125-valid-palindrome](https://github.com/AP3008/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/AP3008/leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/AP3008/leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/AP3008/leetcode-submissions/tree/master/0143-reorder-list) |
@@ -251,6 +252,7 @@ Each folder represents a problem and is formatted:
 | [0076-minimum-window-substring](https://github.com/AP3008/leetcode-submissions/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/AP3008/leetcode-submissions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/AP3008/leetcode-submissions/tree/master/0091-decode-ways) |
+| [0125-valid-palindrome](https://github.com/AP3008/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/AP3008/leetcode-submissions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/AP3008/leetcode-submissions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/AP3008/leetcode-submissions/tree/master/0208-implement-trie-prefix-tree) |
