@@ -1,15 +1,13 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        l, r = 0, 1 
-        profit = 0 
-        while r < len(prices):
-            curr = prices[r] - prices[l]
-            if curr > profit:
-                profit = curr
+        # prof = prices[r] - prices[l]
+        l = 0 
+        res = 0
+        for r in range(1, len(prices)):
+            res = max(res, prices[r]-prices[l])
             if prices[l] > prices[r]:
-                l = r
-                r+=1 
-            else:
-                r+=1
-        return profit  
-        
+                l = r 
+        return res 
+
+
+
